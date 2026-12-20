@@ -13,9 +13,6 @@ class PermissionSeeder extends Seeder
         $permissions = [
             // User
             'users.view',
-            'users.create',
-            'users.update',
-            'users.delete',
 
             // Ticket
             'tickets.view',
