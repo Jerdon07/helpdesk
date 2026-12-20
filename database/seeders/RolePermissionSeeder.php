@@ -4,7 +4,6 @@ namespace Database\Seeders;
 
 use App\Models\Permission;
 use App\Models\Role;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class RolePermissionSeeder extends Seeder
@@ -14,7 +13,7 @@ class RolePermissionSeeder extends Seeder
         $rolePermissions = [
             'administrator' => [
                 'users.view',
-                
+
                 'tickets.view',
                 'tickets.assign',
             ],
