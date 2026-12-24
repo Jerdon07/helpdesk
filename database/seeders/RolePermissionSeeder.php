@@ -26,7 +26,7 @@ class RolePermissionSeeder extends Seeder
                 'tickets.message',
             ],
 
-            'customer' => [
+            'client' => [
                 'users.view',
 
                 'tickets.view',
