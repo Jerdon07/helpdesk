@@ -18,8 +18,8 @@ class Ticket extends Model
     {
         return [
             'priority' => TicketPriority::class,
-            'resolved_at' => 'dateTime',
-            'closed_at' => 'dateTime',
+            'resolved_at' => 'datetime',
+            'closed_at' => 'datetime',
         ];
     }
 
