@@ -15,7 +15,7 @@ class UserSeeder extends Seeder
         $users = [
             ['name' => 'Administrator', 'email' => 'admin@gmail.com', 'roles' => ['administrator']],
             ['name' => 'Agent', 'email' => 'agent@gmail.com', 'roles' => ['agent']],
-            ['name' => 'Client', 'email' => 'client@gmail.com', 'roles' => ['agent']],
+            ['name' => 'Client', 'email' => 'client@gmail.com', 'roles' => ['client']],
         ];
 
         foreach ($users as $userData) {
